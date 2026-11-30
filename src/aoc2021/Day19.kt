@@ -48,7 +48,7 @@ fun main() {
         input.forEach { line ->
             if (line.startsWith("--- ")) {
                 readings = mutableSetOf()
-                report.add(readings!!)
+                report.add(readings)
             } else if (line.isNotBlank()) {
                 val c = line.split(",").map { it.toInt() }
                 readings!!.add(Point3D(c[0], c[1], c[2]))
